@@ -1,9 +1,9 @@
 {
   "id": "traps-and-poisons",
   "title": "Axecleft's Traps, Poisons, and Diseases",
-  "version": "1.11.6.25",
+  "version": "1.11.6.26",
   "manifest": "https://github.com/Axecleft/Traps-and-Poisons-v11/releases/latest/download/module.json",
-  "download": "https://github.com/Axecleft/Traps-and-Poisons-v11/releases/download/1.11.6.25/module.zip",
+  "download": "https://github.com/Axecleft/Traps-and-Poisons-v11/releases/download/1.11.6.26/module.zip",
   "url": "https://github.com/Axecleft/Traps-and-Poisons-v11",
   "compatibility": {
     "minimum": "11",
@@ -16,7 +16,8 @@
     "scripts/trap-generator.js",
     "scripts/poison-creator.js",
     "scripts/trap-kits.js",
-    "scripts/trap-craft.js"
+    "scripts/trap-craft.js",
+    "scripts/holding-breath.js"
   ],
   "relationships": {
     "systems": [
