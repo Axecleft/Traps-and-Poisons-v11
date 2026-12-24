@@ -1,7 +1,14 @@
 # Axecleft's Traps, Poisons, and Diseases
+
+> **Maintenance only:** This is the Foundry v11 / D35E 2.4.3 version. It gets bug fixes but no new features. New development happens in the Foundry v14 / D35E 3.2 version.
+
 A collection of Traps, Poisons, and Diseases from the Dungeons and Dragons 3.5 SRD
 
 Changelog:
+
+v1.11.6.27:
+
+- **Maintenance only.** This is the Foundry v11 / D35E 2.4.3 version. It gets bug fixes but no new features; new development happens in the Foundry v14 / D35E 3.2 version.
 
 v1.14.6.25:
 

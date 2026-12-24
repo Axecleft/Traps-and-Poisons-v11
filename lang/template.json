@@ -1,8 +1,5 @@
 {
  "__ axecleft-crafting.js": "",
- "(+10 DC to work faster)": "",
- "SRD: add +10 to the DC to work faster. Progress is the check result × the higher DC, but failing is likelier.": "",
- "Roll {skill} at DC {dc} (+10, faster)": "",
  " and ": "",
  " or ": "",
  " — +5 to the Spellcraft DC": "",
@@ -617,7 +614,6 @@
  "Magic traps: can be carried": "",
  "Off: a magic trap is built where it will be: only the caster who built it can set it, on the scene where it was built. On: it becomes a magic trap kit that any spellcaster can carry and set elsewhere. Magic traps can never be packed up again.": "",
  "__ trap-pricing.js": "",
- "Market Price": "",
  " (Axecleft extension past CR 10)": "",
  " (×20, automatic reset)": "",
  ", automatic reset +5": "",
